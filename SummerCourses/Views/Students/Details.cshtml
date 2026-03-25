@@ -1,0 +1,57 @@
+﻿@model SummerCourses.Models.Student
+
+@{
+	ViewData["Title"] = "Student Details";
+}
+<div class="container mt-5 animate__animated animate__fadeIn">
+	<div class="text-center mb-4">
+		<h1 class="text-bg-dark fw-bold"><i class="bi bi-person-vcard"></i> Student Details</h1>
+	</div>
+</div>
+<div class="container mt-5 animate__animated animate__fadeIn">
+	<div class="card shadow-lg border-0 rounded-4 p-4">
+		<div class="d-flex align-items-center mb-4">
+			<img src="@(string.IsNullOrEmpty(Model.PhotoPath) ? "/Photos/No_Image_Available.png" : Model.PhotoPath)"
+				 alt="@Model.FullName"
+				 class="rounded-circle shadow-sm me-3 zoom-img border border-3 border-light"
+				 style="width:110px; height:110px; object-fit:cover;">
+		</div>
+		<dl class="row animated-list">
+			<dt class="col-sm-3 fw-bold text-primary"><i class="bi bi-person"></i> Full Name</dt>
+			<dd class="col-sm-9">@Model.FullName</dd>
+
+			<dt class="col-sm-3 fw-bold text-primary"><i class="bi bi-telephone"></i> Phone</dt>
+			<dd class="col-sm-9">@Model.Phone</dd>
+
+			<dt class="col-sm-3 fw-bold text-primary"><i class="bi bi-envelope-at"></i> Email</dt>
+			<dd class="col-sm-9">@Model.Email</dd>
+
+			<dt class="col-sm-3 fw-bold text-primary"><i class="bi bi-calendar3"></i> Date of Birth</dt>
+			<dd class="col-sm-9">@Model.DateOfBirth.ToShortDateString()</dd>
+
+			<dt class="col-sm-3 fw-bold text-primary"><i class="bi bi-gender-ambiguous"></i> Gender</dt>
+			<dd class="col-sm-9">@Model.Gender</dd>
+
+			<dt class="col-sm-3 fw-bold text-primary"><i class="bi bi-mortarboard"></i> Level</dt>
+			<dd class="col-sm-9">@Model.Level</dd>
+
+			<dt class="col-sm-3 fw-bold text-primary"><i class="bi bi-graph-up"></i> Score</dt>
+			<dd class="col-sm-9">@Model.Score</dd>
+
+			<dt class="col-sm-3 fw-bold text-primary"><i class="bi bi-journal-bookmark"></i> Course</dt>
+			<dd class="col-sm-9">@Model.Course.Name</dd>
+		</dl>
+
+		<div class="mt-4 d-flex gap-3 justify-content-end">
+			<a asp-action="Index" class="btn btn-secondary btn-lg shadow-sm hover-scale">
+				<i class="bi bi-arrow-left-circle"></i> Back to List
+			</a>
+			<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning btn-lg shadow-sm hover-scale">
+				<i class="bi bi-pencil-square"></i> Edit
+			</a>
+			<a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger btn-lg shadow-sm hover-scale">
+				<i class="bi bi-trash"></i> Delete
+			</a>
+		</div>
+	</div>
+</div>

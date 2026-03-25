@@ -1,0 +1,56 @@
+﻿@model SummerCourses.Models.Course
+
+@{
+    ViewData["Title"] = "Course Details";
+}
+
+<div class="container mt-5 animate__animated animate__fadeIn">
+    <div class="text-center mb-4">
+        <h1 class="fw-bold text-primary"><i class="bi bi-card-list"></i> Course Details</h1>
+        <p class="lead">Here are the details of this Course</p>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <dl class="row mb-0">
+                <dt class="col-sm-3 fw-bold">Name</dt>
+                <dd class="col-sm-9">@Html.DisplayFor(model => model.Name)</dd>
+
+                <dt class="col-sm-3 fw-bold">Description</dt>
+                <dd class="col-sm-9">@Html.DisplayFor(model => model.Description)</dd>
+
+                <dt class="col-sm-3 fw-bold">Course Level</dt>
+                <dd class="col-sm-9">@Html.DisplayFor(model => model.CourseLevel)</dd>
+
+                <dt class="col-sm-3 fw-bold">Duration</dt>
+                <dd class="col-sm-9">@Html.DisplayFor(model => model.Duration) &nbsp;hours</dd>
+                <dt class="col-sm-3">Number Of Students</dt>
+                <dd class="col-sm-9">@Html.DisplayFor(model => model.StudentsTaught)</dd>
+                <dt class="col-sm-3 fw-bold">Instructor</dt>
+                <dd class="col-sm-9">@Html.DisplayFor(model => model.Instructor.FullName)</dd>
+            </dl>
+
+            <div class="mt-4 d-flex justify-content-between">
+                <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-warning btn-lg shadow-sm hover-scale">
+                    <i class="bi bi-pencil-square"></i> Edit
+                </a>
+                <a asp-action="Delete" asp-route-id="@Model?.Id" class="btn btn-danger btn-lg shadow-sm hover-scale">
+                    <i class="bi bi-trash"></i> Delete
+                </a>
+                <a asp-action="Index" class="btn btn-secondary btn-lg shadow-sm hover-scale">
+                    <i class="bi bi-arrow-left-circle"></i> Back to List
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hover-scale:hover {
+        transform: scale(1.05);
+        transition: all 0.3s ease-in-out;
+    }
+</style>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />

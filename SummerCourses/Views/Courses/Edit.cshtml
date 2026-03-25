@@ -1,0 +1,69 @@
+﻿@model SummerCourses.Models.Course
+
+@{
+	ViewData["Title"] = "Edit Course";
+}
+
+<div class="container mt-5 animate__animated animate__fadeIn">
+	<div class="text-center mb-4">
+		<h1 class="fw-bold text-primary"><i class="bi bi-pencil-square"></i> Edit Course</h1>
+		<p class="lead">Update the details of this Course below</p>
+	</div>
+
+	<div class="card shadow-sm mb-4">
+		<div class="card-body">
+			<form asp-action="Edit">
+				<input type="hidden" asp-for="Id" />
+
+				<div class="mb-3">
+					<label asp-for="Name" class="form-label fw-bold"></label>
+					<input asp-for="Name" class="form-control form-control-lg" />
+					<span asp-validation-for="Name" class="text-danger"></span>
+				</div>
+
+				<div class="mb-3">
+					<label asp-for="Description" class="form-label fw-bold"></label>
+					<input asp-for="Description" class="form-control form-control-lg" />
+					<span asp-validation-for="Description" class="text-danger"></span>
+				</div>
+
+				<div class="mb-4">
+					<label asp-for="CourseLevel" class="form-label fw-bold"></label>
+					<select asp-for="CourseLevel" class="form-select form-select-lg shadow-sm">
+						<option selected disabled value="">-- Select Course Level --</option>
+						<option value="Beginner">Beginner</option>
+						<option value="Intermediate">Intermediate</option>
+						<option value="Advanced">Advanced</option>
+					</select>
+					<span asp-validation-for="CourseLevel" class="text-danger small"></span>
+				</div>
+
+				<div class="mb-4">
+					<label asp-for="Duration" class="form-label fw-bold"></label>
+					<input asp-for="Duration" class="form-control form-control-lg shadow-sm" placeholder="Enter Course Hours" />
+					<span asp-validation-for="Duration" class="text-danger small"></span>
+				</div>
+				<div class="mb-4">
+					<label asp-for="Instructor" class="form-label fw-bold"></label>
+					<select asp-for="InstructorId" asp-items="ViewBag.InstructorId" class="form-select form-select-lg shadow-sm">
+						<option selected disabled value="">-- Select Course Instructor --</option>
+					</select>
+				</div>
+				<div class="d-flex justify-content-between mt-4">
+					<input type="submit" value="Save" class="btn btn-success btn-lg shadow-sm hover-scale" />
+					<a asp-action="Index" class="btn btn-secondary btn-lg shadow-sm hover-scale">Back to List</a>
+				</div>
+			</form>
+		</div>
+	</div>
+</div>
+
+<style>
+	.hover-scale:hover {
+		transform: scale(1.05);
+		transition: all 0.3s ease-in-out;
+	}
+</style>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />

@@ -1,0 +1,130 @@
+﻿@using Microsoft.EntityFrameworkCore
+@using SummerCourses.Data
+@model IEnumerable<SummerCourses.Models.Instructor>
+
+@{
+	ViewData["Title"] = "NumberOfInstructors";
+}
+
+<h1 class="text-center mb-4 fw-bold text-primary"> Instructors List</h1>
+
+<p class="d-flex justify-content-between align-items-center mb-4">
+	<a asp-action="Create" class="btn btn-success shadow-lg d-flex align-items-center gap-2">
+		<i class="bi bi-file-plus"></i>
+		Add New Instructor
+	</a>
+
+	<form method="get" asp-controller="Instructors" asp-action="Index" class="d-flex col-4">
+		<div class="input-group shadow-sm">
+			<input type="text" value="@ViewBag.searchBag" name="search"
+				   class="form-control rounded-start-pill border-0 shadow-sm"
+				   placeholder="Search instructors..." />
+			<button type="submit" class="btn btn-primary rounded-end-pill px-4">
+				<i class="bi bi-search"></i>
+			</button>
+		</div>
+	</form>
+</p>
+
+<table class="table table-hover table-bordered shadow-sm animated-table">
+	<thead class="table-primary text-center">
+		<tr>
+			<th>@Html.DisplayNameFor(model => model.FullName)</th>
+			<th>@Html.DisplayNameFor(model => model.Phone)</th>
+			<th>@Html.DisplayNameFor(model => model.Email)</th>
+			<th>@Html.DisplayNameFor(model => model.DateOfBirth)</th>
+			<th>@Html.DisplayNameFor(model => model.Gender)</th>
+			<th>@Html.DisplayNameFor(model => model.CoursesTaught)</th>
+			<th>@Html.DisplayNameFor(model => model.Salary)</th>
+			<th>@Html.DisplayNameFor(model => model.JobRank)</th>
+			<th>Photo</th>
+			<th>@Html.DisplayNameFor(model => model.DepartmentId)</th>
+			<th>Actions</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var item in Model)
+		{
+			<tr class="fade-in-row text-center">
+				<td>@Html.DisplayFor(modelItem => item.FullName)</td>
+				<td>@Html.DisplayFor(modelItem => item.Phone)</td>
+				<td>@Html.DisplayFor(modelItem => item.Email)</td>
+				<td>@item.DateOfBirth.ToString("yyyy/MM/dd")</td>
+				<td>@Html.DisplayFor(modelItem => item.Gender)</td>
+				@{
+					ApplicationDbContext context = new ApplicationDbContext();
+					Instructor instructor = context.Instructors.Include(oo => oo.Courses).FirstOrDefault(od => od.Id == item.Id);
+					instructor.CoursesTaught = instructor.Courses.Count();
+					item.CoursesTaught = instructor.Courses.Count();
+					context.Update(instructor);
+					context.SaveChanges();
+
+				}
+				<td>@Html.DisplayFor(modelItem => item.CoursesTaught)</td>
+				<td>@Html.DisplayFor(modelItem => item.Salary)</td>
+				<td>@Html.DisplayFor(modelItem => item.JobRank)</td>
+				<td>
+					<img src="@item.PhotoPath" class="rounded-circle shadow-sm" style="width:50px;height:50px;object-fit:cover;" />
+				</td>
+				<td>@Html.DisplayFor(modelItem => item.Department.Name)</td>
+				<td class="text-center">
+					<div class="btn btn-group">
+						<a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-primary   hover-scale">
+							<i class="bi bi-pencil-square"></i> Edit
+						</a>
+						<a asp-action="Details" asp-route-id="@item.Id" class="btn btn-success   hover-scale">
+							<i class="bi bi-eye"></i> Details
+						</a>
+						<a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger  hover-scale">
+							<i class="bi bi-trash"></i> Delete
+						</a>
+					</div>
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>
+
+<style>
+	.fade-in-row {
+		opacity: 0;
+		transform: translateY(15px);
+		animation: fadeInUp 0.5s ease forwards;
+	}
+
+		.fade-in-row:nth-child(odd) {
+			animation-delay: 0.1s;
+		}
+
+		.fade-in-row:nth-child(even) {
+			animation-delay: 0.2s;
+		}
+
+	@@keyframes fadeInUp {
+		to {
+			opacity: 1;
+			transform: translateY(0);
+		}
+	}
+
+	.animated-table {
+		border-radius: 12px;
+		overflow: hidden;
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+	}
+
+		.animated-table:hover {
+			transform: scale(1.01);
+			box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+		}
+
+	thead {
+		background: linear-gradient(45deg, #007bff, #00c4ff);
+		color: white;
+	}
+
+	tbody tr:hover {
+		background-color: rgba(0, 123, 255, 0.1);
+		transition: background-color 0.3s ease;
+	}
+</style>

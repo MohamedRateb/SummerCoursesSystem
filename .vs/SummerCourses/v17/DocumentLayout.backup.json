@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|e:\\read only(system)\\cources\\iti\\finalprojectbymohamedrateb\\summercourses\\summercourses\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|solutionrelative:summercourses\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|e:\\read only(system)\\cources\\iti\\finalprojectbymohamedrateb\\summercourses\\summercourses\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|solutionrelative:summercourses\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|e:\\read only(system)\\cources\\iti\\finalprojectbymohamedrateb\\summercourses\\summercourses\\views\\instructors\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|solutionrelative:summercourses\\views\\instructors\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|e:\\read only(system)\\cources\\iti\\finalprojectbymohamedrateb\\summercourses\\summercourses\\views\\courses\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|solutionrelative:summercourses\\views\\courses\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|e:\\read only(system)\\cources\\iti\\finalprojectbymohamedrateb\\summercourses\\summercourses\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|solutionrelative:summercourses\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|e:\\read only(system)\\cources\\iti\\finalprojectbymohamedrateb\\summercourses\\summercourses\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|solutionrelative:summercourses\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|e:\\read only(system)\\cources\\iti\\finalprojectbymohamedrateb\\summercourses\\summercourses\\views\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|solutionrelative:summercourses\\views\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|e:\\read only(system)\\cources\\iti\\finalprojectbymohamedrateb\\summercourses\\summercourses\\views\\instructors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF91982F-9451-495F-ACD0-CC84674DEEEE}|SummerCourses\\SummerCourses.csproj|solutionrelative:summercourses\\views\\instructors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 243,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Models\\Instructor.cs",
+              "RelativeDocumentMoniker": "SummerCourses\\Models\\Instructor.cs",
+              "ToolTip": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Models\\Instructor.cs",
+              "RelativeToolTip": "SummerCourses\\Models\\Instructor.cs",
+              "ViewState": "AgIAAAoAAABoZmZmZsY0wBkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T12:10:17.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "SummerCourses\\Controllers\\CoursesController.cs",
+              "ToolTip": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "SummerCourses\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAKEAAAAAAQAAAAA4wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T12:10:03.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Views\\Instructors\\Details.cshtml",
+              "RelativeDocumentMoniker": "SummerCourses\\Views\\Instructors\\Details.cshtml",
+              "ToolTip": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Views\\Instructors\\Details.cshtml",
+              "RelativeToolTip": "SummerCourses\\Views\\Instructors\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T12:09:50.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Views\\Courses\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SummerCourses\\Views\\Courses\\Delete.cshtml",
+              "ToolTip": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Views\\Courses\\Delete.cshtml",
+              "RelativeToolTip": "SummerCourses\\Views\\Courses\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-14T12:09:46.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SummerCourses\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SummerCourses\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAMcCAAAANDMzMzM3wM4CAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T22:00:03.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Views\\Departments\\Index.cshtml",
+              "RelativeDocumentMoniker": "SummerCourses\\Views\\Departments\\Index.cshtml",
+              "ToolTip": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Views\\Departments\\Index.cshtml",
+              "RelativeToolTip": "SummerCourses\\Views\\Departments\\Index.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:57:27.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Views\\Instructors\\Index.cshtml",
+              "RelativeDocumentMoniker": "SummerCourses\\Views\\Instructors\\Index.cshtml",
+              "ToolTip": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Views\\Instructors\\Index.cshtml",
+              "RelativeToolTip": "SummerCourses\\Views\\Instructors\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T21:55:18.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Program.cs",
+              "RelativeDocumentMoniker": "SummerCourses\\Program.cs",
+              "ToolTip": "E:\\read only(system)\\cources\\ITI\\FinalProjectByMohamedRateb\\SummerCourses\\SummerCourses\\Program.cs",
+              "RelativeToolTip": "SummerCourses\\Program.cs",
+              "ViewState": "AgIAABsAAAAgMzMzMzM3wB8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T23:29:59.365Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
